@@ -136,6 +136,17 @@ This segment represented a small portion of the portfolio but showed a significa
 - Late payments are effective early warning signals for credit risk monitoring.
 - High-risk customers can be identified more effectively by combining utilization, DTI, and repayment behavior.
 
+
+## Quantitative Results
+
+Key findings from the analysis include:
+
+- Poor credit score borrowers showed approximately twice the default rate of Excellent borrowers.
+- High DTI groups consistently demonstrated the highest default rates across all income segments.
+- Borrowers with multiple late payments exhibited significantly higher expected loss compared with borrowers with no late payment history.
+- The identified high-risk segment represented less than 1% of the portfolio but generated substantially higher expected loss than the rest of the portfolio.
+
+
 ## Dashboard Pages
 
 The Power BI dashboard includes:
