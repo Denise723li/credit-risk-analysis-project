@@ -1,5 +1,40 @@
 # Credit Card Risk Analysis Dashboard
 
+## Business Problem
+
+Financial institutions need to identify high-risk borrowers early in order to reduce potential credit losses and improve portfolio quality.
+
+This project simulates a credit risk monitoring workflow by analyzing borrower characteristics, payment behavior, and financial stress indicators to identify high-risk customer segments.
+
+
+## Dataset Overview
+
+The dataset contains 50,000 credit card customers and includes:
+
+- Credit Score
+- Income
+- Credit Limit
+- Credit Card Balance
+- Credit Utilization
+- Debt-to-Income Ratio (DTI)
+- Late Payments
+- Default Flag
+  
+
+## Project Objectives
+
+- Evaluate the overall risk profile of the credit card portfolio
+- Measure the overall default rate and portfolio quality
+- Analyze credit risk across different credit score segments
+- Examine how credit utilization affects borrower default behavior
+- Compare default rates across income groups
+- Analyze borrower repayment behavior through late payment patterns
+- Assess financial stress indicators such as debt-to-income ratio
+- Identify potential high-risk borrower segments
+- Detect early warning signals for credit risk monitoring
+- Simulate portfolio risk analysis workflows used by financial institutions
+
+
 ## Project Overview
 
 This project analyzes a credit card portfolio to identify key credit risk drivers, estimate expected loss, and segment high-risk borrowers. The analysis was completed using **MySQL** for data aggregation and risk metric calculation, and **Power BI** for dashboard visualization.
@@ -123,13 +158,35 @@ The Power BI dashboard includes:
 6. **High-Risk Segmentation**  
    High-risk customer profile, default rate comparison, and expected loss impact.
 
-## Interview Summary
+## Key Findings
 
-This project demonstrates how SQL and Power BI can be used to analyze credit risk, detect early warning signals, and identify high-risk customers. The analysis moves from descriptive portfolio summary to deeper risk segmentation and expected loss estimation, simulating a simplified credit risk workflow used by financial institutions.
+### 1. Credit Score is a strong predictor of default risk
 
-A concise interview explanation:
+Default rates decrease consistently as credit scores increase.
 
-> In this project, I analyzed a credit card portfolio to identify key credit risk drivers and high-risk customer segments. I used SQL to calculate default rates, borrower distributions, PD, LGD, EAD, and expected loss, then built a Power BI dashboard to visualize the results. I found that income alone was not a strong predictor of default, while behavioral factors such as high utilization, high DTI, and late payments were much stronger early warning signals. Based on these insights, I defined a high-risk segment that showed significantly higher default rates and expected loss compared with the rest of the portfolio.
+### 2. High DTI is a major risk driver
+
+Customers with higher debt-to-income ratios consistently exhibit higher default rates regardless of income level.
+
+### 3. Late payments serve as early warning signals
+
+Borrowers with multiple late payments show significantly higher default rates.
+
+### 4. High-risk customers generate disproportionate losses
+
+The identified high-risk segment contributes significantly higher expected losses than the rest of the portfolio.
+
+
+## Business Recommendations
+
+Based on the analysis:
+
+- Increase monitoring for customers with high DTI ratios.
+- Use late payment behavior as an early warning signal.
+- Review credit limits for customers with high utilization.
+- Prioritize high-risk segments for proactive risk management.
+
+  
 
 ## Repository Structure
 
