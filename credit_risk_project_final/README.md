@@ -1,5 +1,18 @@
 # Credit Card Risk Analysis Dashboard
 
+## Key Skills Demonstrated
+
+- Credit Risk Analysis
+- Portfolio Risk Monitoring
+- Risk Segmentation
+- Expected Loss Analysis
+- SQL Data Analysis
+- Power BI Dashboard Development
+- Risk Driver Identification
+- Early Warning Signal Detection
+
+  
+
 ## Business Problem
 
 Financial institutions need to identify high-risk borrowers early in order to reduce potential credit losses and improve portfolio quality.
@@ -190,12 +203,12 @@ The identified high-risk segment contributes significantly higher expected losse
 
 ## Business Recommendations
 
-Based on the analysis:
+Based on the findings:
 
-- Increase monitoring for customers with high DTI ratios.
-- Use late payment behavior as an early warning signal.
-- Review credit limits for customers with high utilization.
-- Prioritize high-risk segments for proactive risk management.
+- Increase monitoring frequency for customers with high DTI ratios.
+- Use repeated late payments as an early warning trigger.
+- Review credit limits for customers with consistently high utilization.
+- Prioritize high-risk segments for proactive portfolio monitoring and intervention.
 
   
 
